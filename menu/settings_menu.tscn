@@ -1,8 +1,8 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://daj4pu485gt7t"]
 
-[ext_resource type="Script" path="res://addons/settings_menu/menu/settings_menu.gd" id="1_menu"]
+[ext_resource type="Script" uid="uid://dmqarfhphjd30" path="res://addons/settings_menu/menu/settings_menu.gd" id="1_menu"]
 
-[node name="SettingsMenu" type="CanvasLayer"]
+[node name="SettingsMenu" type="CanvasLayer" unique_id=1792497446]
 process_mode = 3
 layer = 90
 script = ExtResource("1_menu")
